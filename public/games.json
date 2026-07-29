@@ -1,0 +1,67 @@
+[
+    {
+        "title": "Trails in the Sky",
+        "image": "fc.jpg",
+        "arc": "Sky"
+    },
+        {
+        "title": "Trails in the Sky SC",
+        "image": "sc.jpg",
+        "arc": "Sky"
+    },
+        {
+        "title": "Trails in the Sky the 3rd",
+        "image": "third.jpg",
+        "arc": "Sky"
+    },
+        {
+        "title": "Trails from Zero",
+        "image": "zero.jpg",
+        "arc": "Crossbell"
+    },
+        {
+        "title": "Trails to Azure",
+        "image": "azure.jpg",
+        "arc": "Crossbell"
+    },
+        {
+        "title": "Trails of Cold Steel",
+        "image": "cs1.jpg",
+        "arc": "Cold Steel"
+    },
+        {
+        "title": "Trails of Cold Steel II",
+        "image": "cs2.jpg",
+        "arc": "Cold Steel"
+    },
+        {
+        "title": "Trails of Cold Steel III",
+        "image": "cs3.jpg",
+        "arc": "Cold Steel"
+    },
+        {
+        "title": "Trails of Cold Steel IV",
+        "image": "cs4.jpg",
+        "arc": "Cold Steel"
+    },
+            {
+        "title": "Trails into Reverie",
+        "image": "reverie.jpg",
+        "arc": "Crossbell, Cold Steel"
+    },
+            {
+        "title": "Trails through Daybreak",
+        "image": "daybreak.jpg",
+        "arc": "Calvard"
+    },
+            {
+        "title": "Trails through Daybreak II",
+        "image": "daybreak2.jpg",
+        "arc": "Calvard"
+    },
+            {
+        "title": "Trails Beyond the Horizon",
+        "image": "horizon.jpg",
+        "arc": "Calvard"
+    }
+]
